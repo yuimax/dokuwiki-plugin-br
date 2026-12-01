@@ -1,0 +1,7 @@
+base   br
+author Your Name
+email  your@email.com
+date   2026-11-29
+name   BR Plugin
+desc   Enables <br>, <br/>, <br /> tags
+url    https://example.com
