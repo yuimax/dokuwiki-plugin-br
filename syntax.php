@@ -5,7 +5,7 @@
  * Enables <br>, <br/>, <br /> tags
  *
  * @license GPL 2 http://www.gnu.org/licenses/gpl-2.0.html
- * @author  yuima
+ * @author  yuimax
  */
 
 class syntax_plugin_br extends DokuWiki_Syntax_Plugin {
